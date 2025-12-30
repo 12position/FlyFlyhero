@@ -1,0 +1,24 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略所有 ONNX 模型和大文件
+*.onnx
+*.onnx.data
+*.bin
+*.safetensors
+
+# 忽略输出文件夹
+onnx_output/
+
+# 忽略原始模型文件夹 (太大了，只要保留空文件夹或者说明即可)
+Qwen3-1.7B/
+
+# 忽略虚拟环境 (如果有)
+.venv/
+env/
+venv/
+
+# 忽略 IDE 配置
+.vscode/
+.idea/
